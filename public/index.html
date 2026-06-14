@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Japan Beauty Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Japan Beauty Studio home">
+        <span class="brand-mark">花</span>
+        <span>Japan Beauty</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#rituals">Rituals</a>
+        <a href="#collection">Collection</a>
+        <a href="#booking">Booking</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true">
+          <div class="sun"></div>
+          <div class="fan fan-one"></div>
+          <div class="fan fan-two"></div>
+          <div class="branch branch-one"></div>
+          <div class="branch branch-two"></div>
+          <div class="petal petal-one"></div>
+          <div class="petal petal-two"></div>
+          <div class="petal petal-three"></div>
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Tokyo inspired skincare and beauty rituals</p>
+          <h1 id="hero-title">Japan Beauty Studio</h1>
+          <p>
+            A calm, premium beauty experience shaped by rice water, camellia,
+            matcha, silk textures, and precise Japanese care rituals.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#booking">Book a Ritual</a>
+            <a class="button secondary" href="#collection">View Collection</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro" aria-label="Beauty highlights">
+        <article>
+          <span>01</span>
+          <h2>Porcelain Glow</h2>
+          <p>Layered hydration, gentle massage, and soft-focus finishing.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h2>Botanical Care</h2>
+          <p>Camellia oil, yuzu, hinoki, and fermented rice actives.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h2>Quiet Luxury</h2>
+          <p>Minimal visual design, warm hospitality, and refined detail.</p>
+        </article>
+      </section>
+
+      <section class="split-section" id="rituals">
+        <div>
+          <p class="eyebrow">Signature ritual</p>
+          <h2>Geisha Glow Facial</h2>
+          <p>
+            A 70-minute facial inspired by traditional Japanese preparation:
+            cleansing steam, rice enzyme polish, shiatsu face massage, green tea
+            mineral mask, and camellia barrier oil.
+          </p>
+          <ul class="check-list">
+            <li>Double cleanse with silk foam</li>
+            <li>Rice enzyme polish for gentle brightness</li>
+            <li>Matcha mask with cooling jade stones</li>
+          </ul>
+        </div>
+        <div class="ritual-panel">
+          <div class="ritual-card">
+            <span class="price">$96</span>
+            <h3>Glow Facial</h3>
+            <p>Hydrate, brighten, and soften skin in one precise appointment.</p>
+          </div>
+          <div class="ritual-card dark">
+            <span class="price">$138</span>
+            <h3>Kimono Silk Renewal</h3>
+            <p>Full facial ritual with neck, shoulder, and hand treatment.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="collection" id="collection" aria-labelledby="collection-title">
+        <div class="section-heading">
+          <p class="eyebrow">Curated collection</p>
+          <h2 id="collection-title">Japanese Beauty Essentials</h2>
+        </div>
+        <div class="product-grid">
+          <article class="product">
+            <div class="product-visual visual-rice"></div>
+            <h3>Rice Water Essence</h3>
+            <p>Milky hydration for glassy, soft skin.</p>
+          </article>
+          <article class="product">
+            <div class="product-visual visual-matcha"></div>
+            <h3>Matcha Mineral Mask</h3>
+            <p>Calming treatment for tired, stressed skin.</p>
+          </article>
+          <article class="product">
+            <div class="product-visual visual-camellia"></div>
+            <h3>Camellia Silk Oil</h3>
+            <p>Lightweight shine for skin and hair.</p>
+          </article>
+          <article class="product">
+            <div class="product-visual visual-yuzu"></div>
+            <h3>Yuzu Cloud Cream</h3>
+            <p>Fresh citrus moisture with a velvet finish.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="booking" id="booking" aria-labelledby="booking-title">
+        <div>
+          <p class="eyebrow">Visit the studio</p>
+          <h2 id="booking-title">Reserve a Beauty Ritual</h2>
+          <p>
+            Choose a treatment and preferred time. The form gives an instant
+            preview for the selected ritual.
+          </p>
+        </div>
+        <form class="booking-form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" />
+          </label>
+          <label>
+            Treatment
+            <select name="treatment" id="treatment-select">
+              <option value="Geisha Glow Facial">Geisha Glow Facial</option>
+              <option value="Kimono Silk Renewal">Kimono Silk Renewal</option>
+              <option value="Matcha Calm Therapy">Matcha Calm Therapy</option>
+            </select>
+          </label>
+          <label>
+            Preferred Date
+            <input type="date" name="date" />
+          </label>
+          <button class="button primary" type="button" id="preview-button">
+            Preview Booking
+          </button>
+          <p class="booking-preview" id="booking-preview">
+            Selected ritual: Geisha Glow Facial.
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Japan Beauty Studio</p>
+      <p>Tokyo calm, modern skincare, precise rituals.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

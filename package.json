@@ -1,0 +1,19 @@
+{
+  "name": "japan-beauty",
+  "version": "1.0.0",
+  "description": "A refined Japan beauty themed Node.js landing experience.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "node",
+    "japan",
+    "beauty",
+    "skincare",
+    "ui"
+  ],
+  "author": "",
+  "license": "MIT"
+}
